@@ -2,10 +2,10 @@
 
 This wiki is to organize the docs used by utopian.io
 
-English - [[French]] - [Spanish]-[Chinese]-[Korean]
+English - [[French]] - [[Spanish]]-[[Chinese]]-[[Korean]]
 
-[Rules]
+[[Rules]]
 
-[Docs]
+[[Docs]]
 
-[Education]
+[[Education]]
