@@ -2,7 +2,7 @@
 
 Ce wiki sert à organiser les documents utilisés par http://utopian.io
 
-[[English]] - French - [[Spanish]]-[[Chinese]]-[[Korean]]
+[[https://github.com/Chrisaiki/Wikiuto/wiki|English]] - French - [[Spanish]]-[[Chinese]]-[[Korean]]
 
 [[Règles d'utilisation]]
 
